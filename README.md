@@ -1,4 +1,4 @@
-# 🏦 ATM Banking Console Application (C# .NET 8)
+# 🏦 ATM Banking Console Application (C#)
 
 A fully functional ATM console application built with **C# (.NET 8)**.  
 The project simulates core ATM operations such as user authentication, registration, balance management, currency wallets, and transaction history.
