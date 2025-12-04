@@ -1,0 +1,34 @@
+[
+  {
+    "Id": 12345678,
+    "FirstName": "giorgi",
+    "LastName": "giorgobiani",
+    "CardDetails": {
+      "CardNumber": "1234-5678-9123-4567",
+      "Cvc": "123",
+      "ExpirationDate": "12/26",
+      "Pin": "1234"
+    },
+    "Balances": {
+      "GEL": 1900.50,
+      "USD": 1458.00,
+      "EUR": 1824.91
+    }
+  },
+  {
+    "Id": 12345679,
+    "FirstName": "mari",
+    "LastName": "metro",
+    "CardDetails": {
+      "CardNumber": "3913-8160-0763-7647",
+      "Cvc": "654",
+      "ExpirationDate": "12/29",
+      "Pin": "1234"
+    },
+    "Balances": {
+      "GEL": 400.0,
+      "USD": 300.0,
+      "EUR": 0.0
+    }
+  }
+]
